@@ -3,7 +3,7 @@ DAILY BRIEFING
 ============================================================
 
 1) PERFORMANCE - completed US session
-END-OF-DAY PERFORMANCE - Sat 12 Dec 2026, 23:29 ICT
+END-OF-DAY PERFORMANCE - Sun 13 Dec 2026, 22:30 ICT
 Equity: $885.11  (-11.49% since start)  [Alpaca paper (normalised to $1,000)]
 Realized P&L (last 24h): $0.00  over 0 trades (0W / 0L)
 
@@ -22,7 +22,7 @@ Total closed trades since start: 9
 ============================================================
 
 2) SETUP - today's market context
-MORNING BRIEFING - Sat 12 Dec 2026, 23:29 ICT
+MORNING BRIEFING - Sun 13 Dec 2026, 22:30 ICT
 Account: $885.11  (start $1,000.00, -11.49%)  [Alpaca paper (normalised to $1,000)]
 
 Recent moves & levels:

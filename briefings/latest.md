@@ -3,14 +3,14 @@ DAILY BRIEFING
 ============================================================
 
 1) PERFORMANCE - completed US session
-END-OF-DAY PERFORMANCE - Sun 13 Dec 2026, 22:30 ICT
-Equity: $885.11  (-11.49% since start)  [Alpaca paper (normalised to $1,000)]
+END-OF-DAY PERFORMANCE - Mon 14 Dec 2026, 23:50 ICT
+Equity: $890.84  (-10.92% since start)  [Alpaca paper (normalised to $1,000)]
 Realized P&L (last 24h): $0.00  over 0 trades (0W / 0L)
 
 Per-strategy attribution (last 24h):
   (no trades closed in the last 24h)
 
-Open exposure: 4 positions, unrealized $-14.72
+Open exposure: 4 positions, unrealized $-9.00
   DBA  LONG  @ 27.60 stop n/a (?)
   DBC  LONG  @ 29.78 stop n/a (?)
   SPXL LONG  @ 256.88 stop n/a (?)
@@ -22,24 +22,24 @@ Total closed trades since start: 9
 ============================================================
 
 2) SETUP - today's market context
-MORNING BRIEFING - Sun 13 Dec 2026, 22:30 ICT
-Account: $885.11  (start $1,000.00, -11.49%)  [Alpaca paper (normalised to $1,000)]
+MORNING BRIEFING - Mon 14 Dec 2026, 23:50 ICT
+Account: $890.84  (start $1,000.00, -10.92%)  [Alpaca paper (normalised to $1,000)]
 
 Recent moves & levels:
-  SPY    705.85  -0.30%   range 705.13 to 711.37  ATR 1.44
-  QQQ    641.28  -0.13%   range 639.04 to 645.20  ATR 1.91
-  GLD    341.51  -2.50%   range 333.02 to 352.88  ATR 4.04
-  USO    128.87  -6.07%   range 126.80 to 143.29  ATR 2.11
-  DBC     28.73  -3.35%   range 28.63 to 30.09  ATR 0.19
-  DBA     26.05  -1.08%   range 26.05 to 26.62  ATR 0.08
-  UUP     30.18  +0.85%   range 29.91 to 30.26  ATR 0.07
+  SPY    703.27  -0.97%   range 703.08 to 711.58  ATR 1.81
+  QQQ    639.70  -1.26%   range 639.04 to 650.00  ATR 2.36
+  GLD    335.68  -0.89%   range 333.02 to 352.88  ATR 3.98
+  USO    130.13  -4.74%   range 126.80 to 139.17  ATR 2.02
+  DBC     28.62  -2.54%   range 28.62 to 29.77  ATR 0.18
+  DBA     26.12  -0.55%   range 26.05 to 26.61  ATR 0.09
+  UUP     30.30  +0.20%   range 29.91 to 30.32  ATR 0.07
 
 Open positions: 4
-  DBA  LONG  @ 27.60  stop n/a  uPnL $-28.92 (?)
-  DBC  LONG  @ 29.78  stop n/a  uPnL $-10.74 (?)
-  SPXL LONG  @ 256.88  stop n/a  uPnL $-10.08 (?)
-  UUP  LONG  @ 29.49  stop 29.32  uPnL $35.03 (trend_following)
+  DBA  LONG  @ 27.60  stop n/a  uPnL $-27.79 (?)
+  DBC  LONG  @ 29.78  stop n/a  uPnL $-12.43 (?)
+  SPXL LONG  @ 256.88  stop n/a  uPnL $-10.50 (?)
+  UUP  LONG  @ 29.49  stop 29.32  uPnL $41.72 (trend_following)
 
 Strategies armed (by regime):
-  trend-following : DBC(down, ADX 21.9), UUP(up, ADX 37.6)
-  mean-reversion  : none - no stretched z-score
+  trend-following : DBC(down, ADX 24.8), UUP(up, ADX 39.2)
+  mean-reversion  : SPY(z -2.34)

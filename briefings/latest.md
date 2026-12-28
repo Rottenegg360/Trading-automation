@@ -3,14 +3,14 @@ DAILY BRIEFING
 ============================================================
 
 1) PERFORMANCE - completed US session
-END-OF-DAY PERFORMANCE - Sun 27 Dec 2026, 15:10 ICT
-Equity: $856.05  (-14.40% since start)  [Alpaca paper (normalised to $1,000)]
+END-OF-DAY PERFORMANCE - Mon 28 Dec 2026, 16:20 ICT
+Equity: $858.48  (-14.15% since start)  [Alpaca paper (normalised to $1,000)]
 Realized P&L (last 24h): $0.00  over 0 trades (0W / 0L)
 
 Per-strategy attribution (last 24h):
   (no trades closed in the last 24h)
 
-Open exposure: 4 positions, unrealized $-43.79
+Open exposure: 4 positions, unrealized $-41.35
   DBA  LONG  @ 27.60 stop n/a (?)
   DBC  LONG  @ 29.78 stop n/a (?)
   SPXL LONG  @ 256.88 stop n/a (?)
@@ -22,8 +22,8 @@ Total closed trades since start: 9
 ============================================================
 
 2) SETUP - today's market context
-MORNING BRIEFING - Sun 27 Dec 2026, 15:10 ICT
-Account: $856.05  (start $1,000.00, -14.40%)  [Alpaca paper (normalised to $1,000)]
+MORNING BRIEFING - Mon 28 Dec 2026, 16:20 ICT
+Account: $858.48  (start $1,000.00, -14.15%)  [Alpaca paper (normalised to $1,000)]
 
 Recent moves & levels:
   SPY    740.08  -0.03%   range 732.52 to 740.46  ATR 0.99
@@ -35,10 +35,10 @@ Recent moves & levels:
   UUP     29.68  -0.02%   range 29.63 to 29.81  ATR 0.05
 
 Open positions: 4
-  DBA  LONG  @ 27.60  stop n/a  uPnL $-33.99 (?)
+  DBA  LONG  @ 27.60  stop n/a  uPnL $-35.49 (?)
   DBC  LONG  @ 29.78  stop n/a  uPnL $-15.14 (?)
-  SPXL LONG  @ 256.88  stop n/a  uPnL $-4.44 (?)
-  UUP  LONG  @ 29.49  stop 29.32  uPnL $9.79 (trend_following)
+  SPXL LONG  @ 256.88  stop n/a  uPnL $-5.14 (?)
+  UUP  LONG  @ 29.49  stop 29.32  uPnL $14.42 (trend_following)
 
 Strategies armed (by regime):
   trend-following : USO(up, ADX 20.3), DBA(down, ADX 24.6), UUP(up, ADX 29.7)

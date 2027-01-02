@@ -3,7 +3,7 @@ DAILY BRIEFING
 ============================================================
 
 1) PERFORMANCE - completed US session
-END-OF-DAY PERFORMANCE - Fri 01 Jan 2027, 16:17 ICT
+END-OF-DAY PERFORMANCE - Sat 02 Jan 2027, 15:47 ICT
 Equity: $867.84  (-13.22% since start)  [Alpaca paper (normalised to $1,000)]
 Realized P&L (last 24h): $0.00  over 0 trades (0W / 0L)
 
@@ -22,7 +22,7 @@ Total closed trades since start: 9
 ============================================================
 
 2) SETUP - today's market context
-MORNING BRIEFING - Fri 01 Jan 2027, 16:17 ICT
+MORNING BRIEFING - Sat 02 Jan 2027, 15:47 ICT
 Account: $867.84  (start $1,000.00, -13.22%)  [Alpaca paper (normalised to $1,000)]
 
 Recent moves & levels:
